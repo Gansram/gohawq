@@ -1,0 +1,38 @@
+version: '3.8'
+services:
+  user-service:
+    build: ./user-service
+    ports:
+      - "8001:8001"
+  product-service:
+    build: ./product-service
+    ports:
+      - "8002:8002"
+  order-service:
+    build: ./order-service
+    ports:
+      - "8003:8003"
+  payment-service:
+    build: ./payment-service
+    ports:
+      - "8004:8004"
+  notification-service:
+    build: ./notification-service
+    ports:
+      - "8005:8005"
+  live-streaming-service:
+    build: ./live-streaming-service
+    ports:
+      - "8006:8006"
+  redis-module:
+    build: ./redis-module
+    ports:
+      - "8007:8007"
+  third-party-service:
+    build: ./third-party-service
+    ports:
+      - "8008:8008"
+  websocket-service:
+    build: ./websocket-service
+    ports:
+      - "8009:8009"
